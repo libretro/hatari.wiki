@@ -4,7 +4,7 @@
 /usr/bin/cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE="<your toolchain root>/share/buildroot/toolchainfile.cmake" \
 	-DENABLE_LIBRETRO=ON -DENABLE_HATARI=OFF -DENABLE_LIBRETRO_STATIC_DEPS=ON . -B"build/webos-armv7a"
 /usr/bin/cmake --build "build/webos-armv7a" --target hatari_libretro --config Release -- -j16
-``
+```
 
 **Windows:**
 
