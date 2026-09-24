@@ -13,7 +13,7 @@ export PKG_CONFIG_LIBDIR=/usr/x86_64-w64-mingw32/lib/pkgconfig
 export PKG_CONFIG_PATH=/usr/x86_64-w64-mingw32/share/pkgconfig
 cmake -B build/win64-ming-release -DCMAKE_BUILD_TYPE=Release -DENABLE_LIBRETRO=ON \
 	-DENABLE_HATARI=OFF -DENABLE_TOOLS=OFF -DENABLE_STATIC_ZLIB=ON -DENABLE_STATIC_CAPSIMAGE=ON -DCMAKE_TOOLCHAIN_FILE=../toolchain-mingw64.cmake -G Ninja
-``
+```
 
 **Linux x64:**
 
